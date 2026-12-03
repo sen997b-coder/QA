@@ -28,7 +28,7 @@ A newer MSI upgrades the old one in place.
 Each release lists the file's SHA-256 checksum. In PowerShell:
 
 ```powershell
-Get-FileHash .\StartupJunker-0.1.3-x64.msi
+Get-FileHash .\StartupJunker-0.1.13-x64.msi
 ```
 
 The hash it prints must match the one in the release notes and in `SHA256SUMS.txt`.
@@ -52,6 +52,12 @@ In the app, open the **Errors & warnings** tab and click **Copy all**. Send that
 Windows version. **Save scan…** writes what the app found to a file, with your computer name and
 Windows user name removed. That file lists your installed and running programs, so look through
 it before you share it.
+
+## Support
+
+Startup Junker is free. If it helped, you can buy me a coffee:
+[paypal.me/kristiaensen](https://paypal.me/kristiaensen). The **Buy me a coffee** button in the app
+opens the same page in your browser.
 
 ## Licence
 
